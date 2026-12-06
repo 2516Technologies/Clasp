@@ -58,7 +58,7 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.15}
   <div class="note">Screens and illustrations from a demo built around Wren &amp; Hollis, a fictional brand. All names and numbers are sample data. Clasp is still in development.</div>
   <div class="tabs" role="tablist"></div>
   <div class="track" tabindex="0" aria-label="Demo screens">
-   <div class="slide" data-tab="Website"><img src="img/website.jpg" alt="Demo brand website home page"><h3>A website that looks like your brand</h3><p>Products, lookbook, wholesale and contact pages.</p></div>
+   <div class="slide" data-tab="Website"><div class="scroller" tabindex="0" aria-label="Demo brand website, scroll down to see the shop"><img src="img/website-full.jpg" alt="Demo brand website home page, followed by a shop with products and add to cart buttons"></div><h3>A website that looks like your brand</h3><p>Scroll down inside the screen to see the marketplace and its Add to cart buttons.</p></div>
    <div class="slide" data-tab="Dashboard"><img src="img/dashboard.jpg" alt="Demo dashboard with revenue, orders and weekly sales"><h3>Your numbers at a glance</h3><p>Revenue, orders, new leads, repeat buyers and top products.</p></div>
    <div class="slide" data-tab="CRM"><img src="img/crm.jpg" alt="Demo CRM with follow-ups and new inquiries"><h3>Follow-ups that don't slip</h3><p>Retail, wholesale and press inquiries in one pipeline.</p></div>
    <div class="slide" data-tab="Directory"><img src="img/directory.jpg" alt="Demo member directory with category filters"><h3>Find your people</h3><p>Browse brands by category, and see who is seeking retailers or open to press.</p></div>
@@ -95,17 +95,10 @@ footer a{color:var(--clay)}
 .flow span{border:1px solid var(--line);background:#fff;border-radius:30px;padding:8px 16px}
 .flow b{color:var(--clay);font-size:20px}
 .flow .hub{background:var(--ink);border-color:var(--ink);color:#fff}
-.shop{display:grid;grid-template-columns:1fr 280px;gap:18px;background:var(--sand);border-radius:8px;padding:18px}
-.items{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.item,.cart{background:#fff;border:1px solid var(--line);border-radius:6px}
-.item{overflow:hidden}
-.item img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.item div{padding:10px 12px;font-size:14px}
-.item small,.cart small{display:block;color:var(--mute)}
-.cart{padding:18px;font-size:14px;align-self:start}
-.cart h3{font-size:21px;margin-bottom:8px}
-.line{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:10px 0}
-.fake{margin-top:14px;background:var(--ink);color:#fff;text-align:center;border-radius:4px;padding:11px;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.shop{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start;background:var(--sand);border-radius:8px;padding:18px}
+.shop img{display:block;width:100%;border-radius:6px;border:1px solid var(--line)}
+.scroller{aspect-ratio:16/10;overflow-y:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+.slide .scroller img{aspect-ratio:auto;height:auto;border:0;border-radius:0}
 @media(max-width:760px){.cards,.shop{grid-template-columns:1fr}}
 </style>
 <section class="wrap why">
@@ -119,25 +112,15 @@ footer a{color:var(--clay)}
   </div>
 </section>
 <section class="wrap market">
-  <div class="eyebrow">Planned</div>
-  <h2>One marketplace, one cart</h2>
-  <p class="lead">We plan to add a shared marketplace where shoppers can discover independent brands and check out with one cart, and to bring listings and orders from the other places you sell into Clasp.</p>
+  <div class="eyebrow">Marketplace</div>
+  <h2>A marketplace with a cart</h2>
+  <p class="lead">Shoppers browse your pieces, add them to a cart and head to checkout, with collaborations featured right beside your products. Clasp will also bring together sales from the other places you sell.</p>
   <div class="flow"><span>Your website</span><span>Shopify</span><span>Etsy</span><span>In person</span><b aria-label="feeds into">&rarr;</b><span class="hub">Clasp</span></div>
   <div class="shop">
-    <div class="items">
-      <div class="item"><img src="img/p-bag.jpg" alt="Gray structured handbag"><div>Structured tote<small>Loom &amp; Ledger · $220</small></div></div>
-      <div class="item"><img src="img/p-scarf.jpg" alt="Stack of folded scarves"><div>Tide chart scarf<small>Foxcord · $85</small></div></div>
-      <div class="item"><img src="img/p-sun.jpg" alt="Dark sunglasses"><div>Acetate sunglasses<small>Stonecrop Studio · $180</small></div></div>
-      <div class="item"><img src="img/p-jewel.jpg" alt="Gold earrings"><div>Cast hoops<small>Aster &amp; Anvil · $95</small></div></div>
-    </div>
-    <div class="cart"><h3>Your cart</h3>
-      <div class="line"><span>Structured tote<small>Loom &amp; Ledger</small></span><span>$220</span></div>
-      <div class="line"><span>Cast hoops<small>Aster &amp; Anvil</small></span><span>$95</span></div>
-      <div class="line"><b>Total</b><b>$315</b></div>
-      <div class="fake" aria-hidden="true">Checkout</div>
-    </div>
+    <img src="img/shop.jpg" alt="Demo shop with a collaboration card, products, prices and add to cart buttons">
+    <img src="img/cart.jpg" alt="Demo cart with two items, a subtotal and a checkout button">
   </div>
-  <p class="small" style="margin-top:10px">Concept preview with fictional brands and sample prices. Not yet available.</p>
+  <p class="small" style="margin-top:10px">Screens from the demo with a fictional brand and sample prices. Clasp is still in development.</p>
 </section>
 
 <section class="wrap join" id="join">
